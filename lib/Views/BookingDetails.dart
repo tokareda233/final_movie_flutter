@@ -15,6 +15,7 @@ class BookingDetails extends StatelessWidget {
   BookingDetails({required this.bookingId,required this.CustomerName,required this.SeatNumber,required this.ImageUrl,required this.MovieName,required this.ShowDate,required this.ShowTime,super.key}){
     UpdateController.text=CustomerName;
   }
+  
 
   @override
   Widget build(BuildContext context) {
