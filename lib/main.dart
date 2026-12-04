@@ -10,7 +10,7 @@ void main() {
     ],
     child: const MyApp()));
 }
-// toka 
+// toka reda
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
